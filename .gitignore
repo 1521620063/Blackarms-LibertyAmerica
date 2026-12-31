@@ -1,0 +1,29 @@
+# Unreal Engine generated / local
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.vsconfig
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# tooling / temp
+.temp/
+.codex/
+.cursor/
+.gemini/
+.superpowers/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
